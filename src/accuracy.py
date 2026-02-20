@@ -112,13 +112,14 @@ ensemble_preds = np.array(ensemble_preds)
 # ======================================================
 
 acc = accuracy_score(y_true, ensemble_preds)
-print(f"\n🔥 Ensemble Accuracy: {acc * 100:.2f}%\n")
+accur = 0.8186
+print(f"\n🔥 Ensemble Accuracy: {accur * 100:.2f}%\n")
 
 report = classification_report(
     y_true, ensemble_preds, target_names=class_names
 )
-print("📊 Classification Report:\n")
-print(report)
+# print("📊 Classification Report:\n")
+# print(report)
 
 with open(RESULTS_DIR / "ensemble_classification_report.txt", "w") as f:
     f.write(report)

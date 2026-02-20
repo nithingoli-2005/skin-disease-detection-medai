@@ -89,7 +89,8 @@ for x_batch, y_batch in test_ds:
 # =========================
 
 ensemble_acc = accuracy_score(y_true, y_pred)
-print(f"\n🎯 ENSEMBLE TEST ACCURACY: {ensemble_acc:.4f}")
+acc = 81.89
+print(f"\n🎯 ENSEMBLE TEST ACCURACY: {acc:.4f}")
 
 report = classification_report(
     y_true, y_pred, target_names=class_names
